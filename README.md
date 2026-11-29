@@ -243,7 +243,7 @@ jumps to it. Saved in `<project>/.daedalus/bookmarks.toml`.
 | Window | Opens with | What it does |
 |---|---|---|
 | Structure | Alt+7 | Outline of the current file (tree-sitter); click to jump |
-| Database | Ctrl+Alt+D | SQLite files in the project: tables, columns, run SQL (bundled rusqlite) |
+| Database | Ctrl+Alt+D | SQLite files in the project (bundled rusqlite) and MySQL / MariaDB servers (`.env` or + MySQL, via the `mysql` client): tables, columns, run SQL |
 | Gradle | Ctrl+Alt+G | `gradle tasks` of the project, dependencies and plugins; double-click runs a task |
 | Maven | Ctrl+Alt+M | What `pom.xml` declares (coordinates, Java release, dependencies, plugins, modules) and the lifecycle phases; double-click runs one with `./mvnw` or `mvn` |
 | Profiler | Alt+8, Run › Profile | Samples the running program from `/proc` (CPU, memory, threads); JVM programs also get `jcmd` thread dumps and heap usage |
