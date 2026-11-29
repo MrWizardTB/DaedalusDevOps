@@ -1,13 +1,13 @@
 [package]
 name = "daedalus-app"
-description = "Daedalus DevOps description = "daedalusIDEA desktop binary: wiring and settings" Data desktop binary"
+description = "Daedalus DevOps & Data desktop binary"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
 
 [[bin]]
-name = "daedalus-devops"
+name = "daedalus"
 path = "src/main.rs"
 
 [dependencies]
